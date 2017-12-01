@@ -7,4 +7,9 @@
 ## Chuẫn đầu ra (CĐR) môn học 
 ## Nội dung
 ## Đánh giá
+> Đánh giá kết quả môn học dựa trên các tiêu chí sau:
+* Điểm chuyên cần: 10% (Điểm danh, các hoạt động trong nhóm
+* Điểm Tự học : 30% (Báo báo theo nhóm)
+* Điểm thi cuối kỳ: 60% (Thực hành trên máy tính)
+
 ## Tài liệu tham khảo
