@@ -1,5 +1,5 @@
 > Nhóm 01: 
-* **Lê Thị Mỹ Dung (Nhóm Trưởng)**
+* **Lê Thị Mỹ Dung (NT)**
 * Nguyễn Mỹ Dung
 * Lê Ngọc Như Ý
 * Bùi Phi Thanh
