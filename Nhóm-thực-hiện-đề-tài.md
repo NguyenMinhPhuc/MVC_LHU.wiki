@@ -1,6 +1,5 @@
 > Nhóm 01: 
 * **Lê Thị Mỹ Dung (NT)**
-* Nguyễn Mỹ Dung
 * Lê Ngọc Như Ý
 * Bùi Phi Thanh
 * Phạm Hoàng Lê Mỹ Linh
@@ -22,9 +21,8 @@
 Đề tài: Quản lý phòng Net
 > Nhóm 4:
 * **Phạm Minh Luân (NT)**
-* Nguyễn Trí Khởi
+* Nguyễn Mỹ Dung
 * Hour Thy
-* Đinh Huy Hoàng
 * Lý Tường Thụy
 
 Đề Tài: Quản lý Cty Vật liệu xây dựng
@@ -72,3 +70,8 @@
 * Nguyễn Ngọc Nhuận
 
 Đề tài: Web Bóng đá
+> Nhóm 11
+* **Nguyen Tri Khoi (NT)**
+* Dinh Huy Hoang
+
+Đề tài: 
