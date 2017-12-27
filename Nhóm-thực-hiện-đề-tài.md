@@ -1,6 +1,5 @@
 > Nhóm 01: 
 * **Lê Thị Mỹ Dung (NT)**
-* Lê Ngọc Như Ý
 * Bùi Phi Thanh
 * Phạm Hoàng Lê Mỹ Linh
 
@@ -24,6 +23,7 @@
 * Nguyễn Mỹ Dung
 * Hour Thy
 * Lý Tường Thụy
+* Lê Ngọc Như Ý
 
 Đề Tài: Quản lý Cty Vật liệu xây dựng
 > Nhóm 05:
