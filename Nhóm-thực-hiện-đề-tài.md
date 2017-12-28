@@ -48,7 +48,7 @@
 * Nguyễn Tiến Hảo
 * Phan Xuân Hải Luân
 
-[Đề tài  Xây dựng Website thông tin](https://github.com/NguyenMinhPhuc/MVC_LHU/wiki/%C4%90%E1%BA%B7c-t%E1%BA%A3-%C4%91%E1%BB%81-t%C3%A0i-7)
+[Đề tài  Xây dựng Website Thương mai điện tử](https://github.com/NguyenMinhPhuc/MVC_LHU/wiki/%C4%90%E1%BA%B7c-t%E1%BA%A3-%C4%91%E1%BB%81-t%C3%A0i-7)
 > Nhóm 08
 * **Truk Vi vĩ Tỷ (NT)**
 * Phạm Sơn Tùng
