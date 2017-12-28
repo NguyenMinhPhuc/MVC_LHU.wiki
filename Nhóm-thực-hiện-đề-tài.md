@@ -3,13 +3,13 @@
 * Bùi Phi Thanh
 * Phạm Hoàng Lê Mỹ Linh
 
-Đề Tài: Một mạng xã hội.
+[Đề tài: Xây dựng trang mạng xã hội](https://github.com/NguyenMinhPhuc/MVC_LHU/wiki/%C4%90%E1%BA%B7c-t%E1%BA%A3-%C4%91%E1%BB%81-t%C3%A0i-1)
 > Nhóm 2
 * **Trần Kim Bảo Phương (NT)**
 * Trần Quốc Dũng
 * Bùi Văn Hoàng
 
-Đề Tài: Web site quản lý thư viện
+[Đề tài Website quản lý thư viện](https://github.com/NguyenMinhPhuc/MVC_LHU/wiki/%C4%90%E1%BA%B7c-t%E1%BA%A3-%C4%91%E1%BB%81-t%C3%A0i-2)
 > Nhóm 3
 * **Trần Sĩ Ngọc (NT)**
 * Vũ Mạnh Cường
