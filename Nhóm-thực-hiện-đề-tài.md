@@ -17,7 +17,7 @@
 * Nguyễn Đình Huệ
 * Nguyễn Hiếu Cường
 
-Đề tài: Quản lý phòng Net
+[Đề tài quản lý phòng Net](https://github.com/NguyenMinhPhuc/MVC_LHU/wiki/%C4%90%E1%BA%B7c-t%E1%BA%A3-%C4%91%E1%BB%81-t%C3%A0i-3)
 > Nhóm 4:
 * **Phạm Minh Luân (NT)**
 * Nguyễn Mỹ Dung
@@ -25,14 +25,14 @@
 * Lý Tường Thụy
 * Lê Ngọc Như Ý
 
-Đề Tài: Quản lý Cty Vật liệu xây dựng
+[Đề tài quản lý Cty vật liệu xây dựng](https://github.com/NguyenMinhPhuc/MVC_LHU/wiki/%C4%90%E1%BA%B7c-t%E1%BA%A3-%C4%91%E1%BB%81-t%C3%A0i-4)
 > Nhóm 05:
 * **Nguyễn Hoàng Phúc (NT)**
 * Nguyễn Phước Thượng 
 * Nguyễn Văn Quang Tụng
 * Trần Trung Hậu
 
-Đề Tài: Web site quản lý bán hàng quần áo
+[Đề tài: Xây dựng website quản lý bán quần áo](https://github.com/NguyenMinhPhuc/MVC_LHU/wiki/%C4%90%E1%BA%B7c-t%E1%BA%A3-%C4%91%E1%BB%81-t%C3%A0i-5)
 > Nhóm 06
 * **Nguyễn Duy Khanh (NT)**
 * Nguyễn Tiến Dũng
@@ -40,20 +40,20 @@
 * Lưu Văn Nam
 * Trần Huỳnh Quốc Vũ
 
-Đề tài: Web Phim
+[Đề tài: Xây dựng web Phim](https://github.com/NguyenMinhPhuc/MVC_LHU/wiki/%C4%90%E1%BA%B7c-t%E1%BA%A3-%C4%91%E1%BB%81-t%C3%A0i-6)
 > Nhóm 07
 * **Nguyễn Vũ Nhân Thiên (NT)**
 * Lê Viết Hải
 * Nguyễn Tiến Hảo
 * Phan Xuân Hải Luân
 
-Đề Tài: Web Thông tin
+[Đề tài  Xây dựng Website thông tin](https://github.com/NguyenMinhPhuc/MVC_LHU/wiki/%C4%90%E1%BA%B7c-t%E1%BA%A3-%C4%91%E1%BB%81-t%C3%A0i-7)
 > Nhóm 08
 * **Truk Vi vĩ Tỷ (NT)**
 * Phạm Sơn Tùng
 * Phùng Hữu Lộc
 
-Đề Tài: Quản lý Nông Trường
+[Đề tài: Xây dựng website quản lý nông trường](https://github.com/NguyenMinhPhuc/MVC_LHU/wiki/%C4%90%E1%BA%B7c-t%E1%BA%A3-%C4%91%E1%BB%81-t%C3%A0i-8)
 > Nhóm 09
 * **Lê Thiện Thuật(NT)**
 * Văn Lương Ngọc
@@ -61,7 +61,7 @@
 * Phan Nhất
 * Lê Thanh Tuấn
 
-Đề tài: Quản lý Bán hàng
+[Đề tài : Xây dựng Website Quản lý Bán hàng](https://github.com/NguyenMinhPhuc/MVC_LHU/wiki/%C4%90%E1%BA%B7c-t%E1%BA%A3-%C4%91%E1%BB%81-t%C3%A0i-9)
 > Nhóm 10
 * **Lâm Tiến Lộc (NT)**
 * Tạ Nguyên Nhật
@@ -69,9 +69,9 @@
 * Nguyễn Văn Linh
 * Nguyễn Ngọc Nhuận
 
-Đề tài: Web Bóng đá
+[Đề Tài Xây dựng Website bóng đá](https://github.com/NguyenMinhPhuc/MVC_LHU/wiki/%C4%90%E1%BA%B7c-t%E1%BA%A3-%C4%91%E1%BB%81-t%C3%A0i-10)
 > Nhóm 11
 * **Nguyen Tri Khoi (NT)**
 * Dinh Huy Hoang
 
-Đề tài: 
+[Đề tài: Xây dựng website quản lý du lịch](https://github.com/NguyenMinhPhuc/MVC_LHU/wiki/%C4%90%E1%BA%B7c-t%E1%BA%A3-%C4%91%E1%BB%81-t%C3%A0i-11)
