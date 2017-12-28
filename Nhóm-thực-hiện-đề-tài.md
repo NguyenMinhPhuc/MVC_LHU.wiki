@@ -2,6 +2,7 @@
 * **Lê Thị Mỹ Dung (NT)**
 * Bùi Phi Thanh
 * Phạm Hoàng Lê Mỹ Linh
+* Ngô Hoàng Minh Châu
 
 [Đề tài: Xây dựng trang mạng xã hội](https://github.com/NguyenMinhPhuc/MVC_LHU/wiki/%C4%90%E1%BA%B7c-t%E1%BA%A3-%C4%91%E1%BB%81-t%C3%A0i-1)
 > Nhóm 2
