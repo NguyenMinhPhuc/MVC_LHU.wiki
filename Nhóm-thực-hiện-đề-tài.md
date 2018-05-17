@@ -18,7 +18,7 @@
 * Nguyễn Đình Huệ
 * Nguyễn Hiếu Cường
 
-[Đề tài Website nghe nhạc](https://github.com/NguyenMinhPhuc/MVC_LHU/wiki/%C4%90%E1%BA%B7c-t%E1%BA%A3-%C4%91%E1%BB%81-t%C3%A0i-3)
+[Đề tài Website nghe nhạc(R)](https://github.com/NguyenMinhPhuc/MVC_LHU/wiki/%C4%90%E1%BA%B7c-t%E1%BA%A3-%C4%91%E1%BB%81-t%C3%A0i-3)
 > Nhóm 4:
 * **Phạm Minh Luân (NT)**
 * Nguyễn Mỹ Dung
