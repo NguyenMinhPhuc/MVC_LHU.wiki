@@ -78,4 +78,4 @@
 [Đề tài: Xây dựng website quản lý du lịch](https://github.com/NguyenMinhPhuc/MVC_LHU/wiki/%C4%90%E1%BA%B7c-t%E1%BA%A3-%C4%91%E1%BB%81-t%C3%A0i-11)
 >Nhóm 12
 * **Bùi Thị Thu Trang**
-[Đề tài: Web tin tức](https://github.com/NguyenMinhPhuc/MVC_LHU/wiki/%C4%90%E1%BA%B7c-t%E1%BA%A3-%C4%91%E1%BB%81-t%C3%A0i-12)
+[Đề tài: Web tin tức(R)](https://github.com/NguyenMinhPhuc/MVC_LHU/wiki/%C4%90%E1%BA%B7c-t%E1%BA%A3-%C4%91%E1%BB%81-t%C3%A0i-12)
